@@ -1,0 +1,8 @@
+*
+!requirements.txt
+!coach/
+!coach/**
+!materials/
+!materials/**
+**/__pycache__
+**/*.pyc

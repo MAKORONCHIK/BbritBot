@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Different ways of learning",
+    "photo": "study.png",
+    "scenes": "A student wearing headphones is working at a laptop at home. In the other picture, three students are discussing their work together in a library.",
+    "reading": "A short break between study sessions may look like wasted time. In fact, a pause can give the brain an opportunity to organise new information. Imagine trying to remember a list of words in a foreign language. You might read the list ten times in a single evening. By the end of the evening, all the words may seem familiar. The following morning, however, you may find it difficult to use them in a conversation.\n\nOne alternative is to divide the same amount of study time into several shorter sessions. At the start of each session, close the book and try to remember the words without looking at them. Then check your answers. Each attempt to bring a word back to mind gives you another opportunity to notice what you still need to practise.",
+    "advert": "River Street Language Club • Join our new Saturday workshop for young speakers.",
+    "cues": [
+      "location of the workshop",
+      "starting time",
+      "price for one student",
+      "availability of online sessions"
+    ]
+  },
+  {
+    "title": "Ways of spending a weekend with friends",
+    "photo": "weekend.png",
+    "scenes": "Three friends are walking along a path in a park beside a lake. In the other picture, a group of friends are watching a film and sharing popcorn in a cinema.",
+    "reading": "Many towns have a park close to the centre. On a warm day, the paths may be full of people walking, cycling or simply looking for a quiet bench. The trees that shade these visitors also have an effect on the temperature of the surrounding streets.\n\nA wall or a road can absorb energy from the sun during the day and release it slowly after dark. When a tree casts a shadow on the same surface, less energy reaches it. Trees also release water into the air through tiny openings in their leaves. As the water changes into a gas, it takes heat from the surrounding area. For these reasons, the choice of where to plant a tree can be just as important as the number of trees in a town.",
+    "advert": "Parkside Cinema • Enjoy a weekend film festival with your friends.",
+    "cues": [
+      "dates of the festival",
+      "nearest underground station",
+      "discounts for students",
+      "possibility of booking tickets online"
+    ]
+  }
+]
